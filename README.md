@@ -1,3 +1,5 @@
-<div align="center">
-	<img src="https://github.com/Azath0th/Azath0th/raw/main/main.gif" alt="Hello. I'm wathing you.">
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./light.svg">
+  <img src="./light.svg" width="100%" alt="Hello！！！">
+</picture>
